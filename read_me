@@ -1,0 +1,49 @@
+# Weather Data Pipeline System
+
+**Option 1 – Basic Version | Month 3: Database Management & APIs**
+
+## Project Overview
+This project collects current weather information for Pune using the OpenWeatherMap API. It processes, validates and stores weather data in an SQLite database using Python.
+
+## Technologies Used
+- Python
+- OpenWeatherMap API
+- SQLite
+- DB Browser for SQLite
+- Pandas
+- Matplotlib
+
+## Key Features
+- Weather data collection for Pune.
+- API integration using Python.
+- ETL (Extract, Transform, Load) pipeline.
+- Data validation and error handling.
+- SQLite database storage.
+- SQL-based weather analysis.
+- Weather graph generation.
+
+## ETL Process
+1. **Extract:** Fetch weather data from the API.
+2. **Transform:** Process and organize the data.
+3. **Validate:** Check data quality.
+4. **Load:** Store records in SQLite.
+
+## Database Tables
+- `cities` – Stores city information.
+- `weather_data` – Stores weather observations.
+- `api_logs` – Stores API activity logs.
+
+## Execution
+The project is executed manually for a single city (Pune).
+
+## Future Scope
+- Multiple-city tracking.
+- Automatic data collection.
+- Weather alerts.
+- Monitoring dashboard.
+
+## Data Source
+[OpenWeatherMap API](https://openweathermap.org/current)
+
+## Conclusion
+This project demonstrates API integration, ETL processing, database management and weather data analysis using Python and SQLite.
